@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\employee_abstractfactory\\employee_abstractfactory\\repository\\concrete product\\sqlemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|solutionrelative:employee_abstractfactory\\repository\\concrete product\\sqlemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\employee_abstractfactory\\employee_abstractfactory\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|solutionrelative:employee_abstractfactory\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\employee_abstractfactory\\employee_abstractfactory\\models\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|solutionrelative:employee_abstractfactory\\models\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\employee_abstractfactory\\employee_abstractfactory\\repository\\abstract product factory\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|solutionrelative:employee_abstractfactory\\repository\\abstract product factory\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\employee_abstractfactory\\employee_abstractfactory\\repository\\abstract product\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|solutionrelative:employee_abstractfactory\\repository\\abstract product\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\employee_abstractfactory\\employee_abstractfactory\\repository\\abstract product\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{619AFE37-9446-4BDC-934A-FB54D81B4D9C}|Employee_AbstractFactory\\Employee_AbstractFactory.csproj|solutionrelative:employee_abstractfactory\\repository\\abstract product\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SQLEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Repository\\Concrete Product\\SQLEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Employee_AbstractFactory\\Repository\\Concrete Product\\SQLEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Repository\\Concrete Product\\SQLEmployeeRepository.cs",
+              "RelativeToolTip": "Employee_AbstractFactory\\Repository\\Concrete Product\\SQLEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T10:25:55.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Employee_AbstractFactory\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Employee_AbstractFactory\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T10:15:49.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Repository\\Abstract Product Factory\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "Employee_AbstractFactory\\Repository\\Abstract Product Factory\\DataAccessFactory.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Repository\\Abstract Product Factory\\DataAccessFactory.cs",
+              "RelativeToolTip": "Employee_AbstractFactory\\Repository\\Abstract Product Factory\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T10:10:00.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Repository\\Abstract Product\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Employee_AbstractFactory\\Repository\\Abstract Product\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Repository\\Abstract Product\\IUnitOfWork.cs",
+              "RelativeToolTip": "Employee_AbstractFactory\\Repository\\Abstract Product\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T10:08:35.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Repository\\Abstract Product\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Employee_AbstractFactory\\Repository\\Abstract Product\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Repository\\Abstract Product\\IEmployeeRepository.cs",
+              "RelativeToolTip": "Employee_AbstractFactory\\Repository\\Abstract Product\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T10:05:10.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employees.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Models\\Employees.cs",
+              "RelativeDocumentMoniker": "Employee_AbstractFactory\\Models\\Employees.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Employee_AbstractFactory\\Employee_AbstractFactory\\Models\\Employees.cs",
+              "RelativeToolTip": "Employee_AbstractFactory\\Models\\Employees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T10:02:54.4Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

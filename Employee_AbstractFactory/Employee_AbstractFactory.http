@@ -1,0 +1,6 @@
+@Employee_AbstractFactory_HostAddress = http://localhost:5064
+
+GET {{Employee_AbstractFactory_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
